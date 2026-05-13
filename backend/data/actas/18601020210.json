@@ -1,0 +1,935 @@
+{
+  "success": true,
+  "message": "",
+  "data": {
+    "id": 18601020210,
+    "idMesa": null,
+    "codigoMesa": "000186",
+    "descripcionMesa": "000186",
+    "idEleccion": 10,
+    "ubigeoNivel01": "AMAZONAS",
+    "ubigeoNivel02": "BAGUA",
+    "ubigeoNivel03": "ARAMANGO",
+    "centroPoblado": "",
+    "nombreLocalVotacion": "IE MIGUEL MONETZA TAFUR",
+    "totalElectoresHabiles": 297,
+    "totalVotosEmitidos": 153,
+    "totalVotosValidos": 121,
+    "totalAsistentes": 153,
+    "porcentajeParticipacionCiudadana": 51.515,
+    "estadoActa": "D",
+    "estadoComputo": "N",
+    "codigoEstadoActa": "C",
+    "descripcionEstadoActa": "Contabilizada",
+    "estadoActaResolucion": "",
+    "estadoDescripcionActaResolucion": null,
+    "descripcionSubEstadoActa": null,
+    "detalle": [
+      {
+        "descripcion": "JUNTOS POR EL PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "SANCHEZ",
+            "apellidoMaterno": "PALOMINO",
+            "nombres": "ROBERTO HELBERT",
+            "cdocumentoIdentidad": "16002918"
+          }
+        ],
+        "ccodigo": "00000010",
+        "nposicion": 16,
+        "nvotos": 44,
+        "nagrupacionPolitica": 10,
+        "nporcentajeVotosValidos": 36.364,
+        "nporcentajeVotosEmitidos": 28.758
+      },
+      {
+        "descripcion": "FUERZA POPULAR",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "FUJIMORI",
+            "apellidoMaterno": "HIGUCHI",
+            "nombres": "KEIKO SOFIA",
+            "cdocumentoIdentidad": "10001088"
+          }
+        ],
+        "ccodigo": "00000008",
+        "nposicion": 21,
+        "nvotos": 29,
+        "nagrupacionPolitica": 8,
+        "nporcentajeVotosValidos": 23.967,
+        "nporcentajeVotosEmitidos": 18.954
+      },
+      {
+        "descripcion": "VOTOS EN BLANCO",
+        "estado": 1,
+        "grafico": 0,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [],
+        "ccodigo": "80",
+        "nposicion": 80,
+        "nvotos": 27,
+        "nagrupacionPolitica": 80,
+        "nporcentajeVotosValidos": null,
+        "nporcentajeVotosEmitidos": 17.647
+      },
+      {
+        "descripcion": "PARTIDO CÍVICO OBRAS",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "BELMONT",
+            "apellidoMaterno": "CASSINELLI",
+            "nombres": "RICARDO PABLO",
+            "cdocumentoIdentidad": "09177250"
+          }
+        ],
+        "ccodigo": "00000014",
+        "nposicion": 3,
+        "nvotos": 22,
+        "nagrupacionPolitica": 14,
+        "nporcentajeVotosValidos": 18.182,
+        "nporcentajeVotosEmitidos": 14.379
+      },
+      {
+        "descripcion": "PARTIDO PATRIÓTICO DEL PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "CALLER",
+            "apellidoMaterno": "GUTIERREZ",
+            "nombres": "HERBERT",
+            "cdocumentoIdentidad": "43409673"
+          }
+        ],
+        "ccodigo": "00000024",
+        "nposicion": 2,
+        "nvotos": 6,
+        "nagrupacionPolitica": 24,
+        "nporcentajeVotosValidos": 4.959,
+        "nporcentajeVotosEmitidos": 3.922
+      },
+      {
+        "descripcion": "VOTOS NULOS",
+        "estado": 1,
+        "grafico": 0,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [],
+        "ccodigo": "81",
+        "nposicion": 81,
+        "nvotos": 5,
+        "nagrupacionPolitica": 81,
+        "nporcentajeVotosValidos": null,
+        "nporcentajeVotosEmitidos": 3.268
+      },
+      {
+        "descripcion": "AHORA NACIÓN - AN",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "LOPEZ CHAU",
+            "apellidoMaterno": "NAVA",
+            "nombres": "PABLO ALFONSO",
+            "cdocumentoIdentidad": "25331980"
+          }
+        ],
+        "ccodigo": "00000002",
+        "nposicion": 24,
+        "nvotos": 4,
+        "nagrupacionPolitica": 2,
+        "nporcentajeVotosValidos": 3.306,
+        "nporcentajeVotosEmitidos": 2.614
+      },
+      {
+        "descripcion": "PARTIDO DEL BUEN GOBIERNO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "NIETO",
+            "apellidoMaterno": "MONTESINOS",
+            "nombres": "JORGE",
+            "cdocumentoIdentidad": "06506278"
+          }
+        ],
+        "ccodigo": "00000016",
+        "nposicion": 6,
+        "nvotos": 3,
+        "nagrupacionPolitica": 16,
+        "nporcentajeVotosValidos": 2.479,
+        "nporcentajeVotosEmitidos": 1.961
+      },
+      {
+        "descripcion": "PODEMOS PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "LUNA",
+            "apellidoMaterno": "GALVEZ",
+            "nombres": "JOSE LEON",
+            "cdocumentoIdentidad": "07246887"
+          }
+        ],
+        "ccodigo": "00000032",
+        "nposicion": 17,
+        "nvotos": 2,
+        "nagrupacionPolitica": 32,
+        "nporcentajeVotosValidos": 1.653,
+        "nporcentajeVotosEmitidos": 1.307
+      },
+      {
+        "descripcion": "PARTIDO DEMOCRÁTICO SOMOS PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "FORSYTH",
+            "apellidoMaterno": "SOMMER",
+            "nombres": "GEORGE PATRICK",
+            "cdocumentoIdentidad": "41265978"
+          }
+        ],
+        "ccodigo": "00000020",
+        "nposicion": 31,
+        "nvotos": 2,
+        "nagrupacionPolitica": 20,
+        "nporcentajeVotosValidos": 1.653,
+        "nporcentajeVotosEmitidos": 1.307
+      },
+      {
+        "descripcion": "PARTIDO DEMÓCRATA UNIDO PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "CARRASCO",
+            "apellidoMaterno": "SALAZAR",
+            "nombres": "CHARLIE",
+            "cdocumentoIdentidad": "40799023"
+          }
+        ],
+        "ccodigo": "00000017",
+        "nposicion": 34,
+        "nvotos": 2,
+        "nagrupacionPolitica": 17,
+        "nporcentajeVotosValidos": 1.653,
+        "nporcentajeVotosEmitidos": 1.307
+      },
+      {
+        "descripcion": "ALIANZA ELECTORAL VENCEREMOS",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "ATENCIO",
+            "apellidoMaterno": "SOTOMAYOR",
+            "nombres": "RONALD DARWIN",
+            "cdocumentoIdentidad": "41373494"
+          }
+        ],
+        "ccodigo": "00000003",
+        "nposicion": 1,
+        "nvotos": 1,
+        "nagrupacionPolitica": 3,
+        "nporcentajeVotosValidos": 0.826,
+        "nporcentajeVotosEmitidos": 0.654
+      },
+      {
+        "descripcion": "PARTIDO SICREO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "ESPA",
+            "apellidoMaterno": "Y GARCES-ALVEAR",
+            "nombres": "ALFONSO CARLOS",
+            "cdocumentoIdentidad": "10266270"
+          }
+        ],
+        "ccodigo": "00000031",
+        "nposicion": 10,
+        "nvotos": 1,
+        "nagrupacionPolitica": 31,
+        "nporcentajeVotosValidos": 0.826,
+        "nporcentajeVotosEmitidos": 0.654
+      },
+      {
+        "descripcion": "PARTIDO PAÍS PARA TODOS",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "ALVAREZ",
+            "apellidoMaterno": "LOAYZA",
+            "nombres": "CARLOS GONSALO",
+            "cdocumentoIdentidad": "06002034"
+          }
+        ],
+        "ccodigo": "00000023",
+        "nposicion": 11,
+        "nvotos": 1,
+        "nagrupacionPolitica": 23,
+        "nporcentajeVotosValidos": 0.826,
+        "nporcentajeVotosEmitidos": 0.654
+      },
+      {
+        "descripcion": "PARTIDO FRENTE DE LA ESPERANZA 2021",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "OLIVERA",
+            "apellidoMaterno": "VEGA",
+            "nombres": "LUIS FERNANDO",
+            "cdocumentoIdentidad": "06280714"
+          }
+        ],
+        "ccodigo": "00000021",
+        "nposicion": 12,
+        "nvotos": 1,
+        "nagrupacionPolitica": 21,
+        "nporcentajeVotosValidos": 0.826,
+        "nporcentajeVotosEmitidos": 0.654
+      },
+      {
+        "descripcion": "PARTIDO POLÍTICO NACIONAL PERÚ LIBRE",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "CERRON",
+            "apellidoMaterno": "ROJAS",
+            "nombres": "VLADIMIR ROY",
+            "cdocumentoIdentidad": "06466585"
+          }
+        ],
+        "ccodigo": "00000027",
+        "nposicion": 13,
+        "nvotos": 1,
+        "nagrupacionPolitica": 27,
+        "nporcentajeVotosValidos": 0.826,
+        "nporcentajeVotosEmitidos": 0.654
+      },
+      {
+        "descripcion": "PARTIDO POLÍTICO COOPERACIÓN POPULAR",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "LESCANO",
+            "apellidoMaterno": "ANCIETA",
+            "nombres": "YONHY",
+            "cdocumentoIdentidad": "01211014"
+          }
+        ],
+        "ccodigo": "00000025",
+        "nposicion": 23,
+        "nvotos": 1,
+        "nagrupacionPolitica": 25,
+        "nporcentajeVotosValidos": 0.826,
+        "nporcentajeVotosEmitidos": 0.654
+      },
+      {
+        "descripcion": "RENOVACIÓN POPULAR",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "LÓPEZ ALIAGA",
+            "apellidoMaterno": "CAZORLA",
+            "nombres": "RAFAEL BERNARDO",
+            "cdocumentoIdentidad": "07845838"
+          }
+        ],
+        "ccodigo": "00000035",
+        "nposicion": 33,
+        "nvotos": 1,
+        "nagrupacionPolitica": 35,
+        "nporcentajeVotosValidos": 0.826,
+        "nporcentajeVotosEmitidos": 0.654
+      },
+      {
+        "descripcion": "FRENTE POPULAR AGRÍCOLA FÍA DEL PERÚ",
+        "estado": 20,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [],
+        "ccodigo": "00000006",
+        "nposicion": 4,
+        "nvotos": 0,
+        "nagrupacionPolitica": 6,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO DEMÓCRATA VERDE",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "GONZALES",
+            "apellidoMaterno": "CASTILLO",
+            "nombres": "ALEX",
+            "cdocumentoIdentidad": "09307547"
+          }
+        ],
+        "ccodigo": "00000018",
+        "nposicion": 5,
+        "nvotos": 0,
+        "nagrupacionPolitica": 18,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO POLÍTICO PERÚ ACCIÓN",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "DIEZ-CANSECO",
+            "apellidoMaterno": "TÁVARA",
+            "nombres": "FRANCISCO ERNESTO",
+            "cdocumentoIdentidad": "08263758"
+          }
+        ],
+        "ccodigo": "00000028",
+        "nposicion": 7,
+        "nvotos": 0,
+        "nagrupacionPolitica": 28,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO POLÍTICO PRIN",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "CHIRINOS",
+            "apellidoMaterno": "PURIZAGA",
+            "nombres": "WALTER GILMER",
+            "cdocumentoIdentidad": "18870364"
+          }
+        ],
+        "ccodigo": "00000030",
+        "nposicion": 8,
+        "nvotos": 0,
+        "nagrupacionPolitica": 30,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PROGRESEMOS",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "JAIMES",
+            "apellidoMaterno": "BLANCO",
+            "nombres": "PAUL DAVIS",
+            "cdocumentoIdentidad": "40139245"
+          }
+        ],
+        "ccodigo": "00000034",
+        "nposicion": 9,
+        "nvotos": 0,
+        "nagrupacionPolitica": 34,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO CIUDADANOS POR EL PERÚ",
+        "estado": 20,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [],
+        "ccodigo": "00000013",
+        "nposicion": 14,
+        "nvotos": 0,
+        "nagrupacionPolitica": 13,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PRIMERO LA GENTE – COMUNIDAD, ECOLOGÍA, LIBERTAD Y PROGRESO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "PEREZ",
+            "apellidoMaterno": "TELLO",
+            "nombres": "MARIA SOLEDAD",
+            "cdocumentoIdentidad": "07867789"
+          }
+        ],
+        "ccodigo": "00000033",
+        "nposicion": 15,
+        "nvotos": 0,
+        "nagrupacionPolitica": 33,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO DEMOCRATICO FEDERAL",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "MASSE",
+            "apellidoMaterno": "FERNANDEZ",
+            "nombres": "ARMANDO JOAQUIN",
+            "cdocumentoIdentidad": "08255194"
+          }
+        ],
+        "ccodigo": "00000019",
+        "nposicion": 18,
+        "nvotos": 0,
+        "nagrupacionPolitica": 19,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "FE EN EL PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "PAZ DE LA BARRA",
+            "apellidoMaterno": "FREIGEIRO",
+            "nombres": "ALVARO GONZALO",
+            "cdocumentoIdentidad": "41904418"
+          }
+        ],
+        "ccodigo": "00000005",
+        "nposicion": 19,
+        "nvotos": 0,
+        "nagrupacionPolitica": 5,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO POLÍTICO INTEGRIDAD DEMOCRÁTICA",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "GROZO",
+            "apellidoMaterno": "COSTA",
+            "nombres": "WOLFGANG MARIO",
+            "cdocumentoIdentidad": "07260881"
+          }
+        ],
+        "ccodigo": "00000026",
+        "nposicion": 20,
+        "nvotos": 0,
+        "nagrupacionPolitica": 26,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "ALIANZA PARA EL PROGRESO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "ACUÑA",
+            "apellidoMaterno": "PERALTA",
+            "nombres": "CESAR",
+            "cdocumentoIdentidad": "17903382"
+          }
+        ],
+        "ccodigo": "00000001",
+        "nposicion": 22,
+        "nvotos": 0,
+        "nagrupacionPolitica": 1,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "LIBERTAD POPULAR",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "BELAUNDE",
+            "apellidoMaterno": "LLOSA",
+            "nombres": "RAFAEL JORGE",
+            "cdocumentoIdentidad": "10219647"
+          }
+        ],
+        "ccodigo": "00000011",
+        "nposicion": 25,
+        "nvotos": 0,
+        "nagrupacionPolitica": 11,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "UN CAMINO DIFERENTE",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "FERNANDEZ",
+            "apellidoMaterno": "BAZAN",
+            "nombres": "ROSARIO DEL PILAR",
+            "cdocumentoIdentidad": "18141156"
+          }
+        ],
+        "ccodigo": "00000037",
+        "nposicion": 26,
+        "nvotos": 0,
+        "nagrupacionPolitica": 37,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "AVANZA PAÍS - PARTIDO DE INTEGRACIÓN SOCIAL",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "WILLIAMS",
+            "apellidoMaterno": "ZAPATA",
+            "nombres": "JOSE DANIEL",
+            "cdocumentoIdentidad": "43287528"
+          }
+        ],
+        "ccodigo": "00000007",
+        "nposicion": 27,
+        "nvotos": 0,
+        "nagrupacionPolitica": 7,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PERÚ MODERNO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "JAICO",
+            "apellidoMaterno": "CARRANZA",
+            "nombres": "CARLOS ERNESTO",
+            "cdocumentoIdentidad": "06529088"
+          }
+        ],
+        "ccodigo": "00000004",
+        "nposicion": 28,
+        "nvotos": 0,
+        "nagrupacionPolitica": 4,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO POLÍTICO PERÚ PRIMERO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "VIZCARRA",
+            "apellidoMaterno": "CORNEJO",
+            "nombres": "MARIO ENRIQUE",
+            "cdocumentoIdentidad": "04411300"
+          }
+        ],
+        "ccodigo": "00000029",
+        "nposicion": 29,
+        "nvotos": 0,
+        "nagrupacionPolitica": 29,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "SALVEMOS AL PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "ORTIZ",
+            "apellidoMaterno": "VILLANO",
+            "nombres": "ANTONIO",
+            "cdocumentoIdentidad": "08587486"
+          }
+        ],
+        "ccodigo": "00000036",
+        "nposicion": 30,
+        "nvotos": 0,
+        "nagrupacionPolitica": 36,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO APRISTA PERUANO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "VALDERRAMA",
+            "apellidoMaterno": "PEÑA",
+            "nombres": "PITTER ENRIQUE",
+            "cdocumentoIdentidad": "43632186"
+          }
+        ],
+        "ccodigo": "00000012",
+        "nposicion": 32,
+        "nvotos": 0,
+        "nagrupacionPolitica": 12,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "FUERZA Y LIBERTAD",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "MOLINELLI",
+            "apellidoMaterno": "ARISTONDO",
+            "nombres": "FIORELLA GIANNINA",
+            "cdocumentoIdentidad": "25681995"
+          }
+        ],
+        "ccodigo": "00000009",
+        "nposicion": 35,
+        "nvotos": 0,
+        "nagrupacionPolitica": 9,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERÚ",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "BECERRA",
+            "apellidoMaterno": "GARCIA",
+            "nombres": "NAPOLEON",
+            "cdocumentoIdentidad": "08058852"
+          }
+        ],
+        "ccodigo": "00000015",
+        "nposicion": 36,
+        "nvotos": 0,
+        "nagrupacionPolitica": 15,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "UNIDAD NACIONAL",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "CHIABRA",
+            "apellidoMaterno": "LEON",
+            "nombres": "ROBERTO ENRIQUE",
+            "cdocumentoIdentidad": "40728264"
+          }
+        ],
+        "ccodigo": "00000038",
+        "nposicion": 37,
+        "nvotos": 0,
+        "nagrupacionPolitica": 38,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "PARTIDO MORADO",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [
+          {
+            "apellidoPaterno": "GUEVARA",
+            "apellidoMaterno": "AMASIFUEN",
+            "nombres": "MESIAS ANTONIO",
+            "cdocumentoIdentidad": "09871134"
+          }
+        ],
+        "ccodigo": "00000022",
+        "nposicion": 38,
+        "nvotos": 0,
+        "nagrupacionPolitica": 22,
+        "nporcentajeVotosValidos": 0.0,
+        "nporcentajeVotosEmitidos": 0.0
+      },
+      {
+        "descripcion": "VOTOS IMPUGNADOS",
+        "estado": 1,
+        "grafico": 1,
+        "cargo": null,
+        "sexo": null,
+        "totalCandidatos": 0,
+        "candidato": [],
+        "ccodigo": "82",
+        "nposicion": 82,
+        "nvotos": 0,
+        "nagrupacionPolitica": 82,
+        "nporcentajeVotosValidos": null,
+        "nporcentajeVotosEmitidos": 0.0
+      }
+    ],
+    "lineaTiempo": [
+      {
+        "codigoEstadoActa": "T",
+        "descripcionEstadoActa": "Digitalización",
+        "descripcionEstadoActaResolucion": null,
+        "fechaRegistro": 1776051764000
+      },
+      {
+        "codigoEstadoActa": "D",
+        "descripcionEstadoActa": "Digitación",
+        "descripcionEstadoActaResolucion": null,
+        "fechaRegistro": 1776051831000
+      },
+      {
+        "codigoEstadoActa": "C",
+        "descripcionEstadoActa": "Contabilizada",
+        "descripcionEstadoActaResolucion": null,
+        "fechaRegistro": 1776051903000
+      }
+    ],
+    "archivos": [
+      {
+        "id": "69dce34ad7b6147f63e6fe04",
+        "tipo": 1,
+        "nombre": "1c84bd04-1f14-45e7-bd3c-3cc3683e16f6.pdf",
+        "descripcion": "ACTA DE ESCRUTINIO",
+        "daudFechaCreacion": 1776083786096
+      },
+      {
+        "id": "69dce34ad7b6147f63e6fe05",
+        "tipo": 2,
+        "nombre": "c5935bb9-e21a-4b7b-b1e6-5e61f02edb22.pdf",
+        "descripcion": "ACTA DE INSTALACIÓN Y SUFRAGIO",
+        "daudFechaCreacion": 1776083786476
+      }
+    ],
+    "codigoSolucionTecnologica": 3,
+    "descripcionSolucionTecnologica": "Convencional"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "departamentos": [
+    {"codigo": "01", "nombre": "AMAZONAS"},
+    {"codigo": "02", "nombre": "ANCASH"},
+    {"codigo": "03", "nombre": "APURIMAC"},
+    {"codigo": "04", "nombre": "AREQUIPA"},
+    {"codigo": "05", "nombre": "AYACUCHO"},
+    {"codigo": "06", "nombre": "CAJAMARCA"},
+    {"codigo": "07", "nombre": "CALLAO"},
+    {"codigo": "08", "nombre": "CUSCO"},
+    {"codigo": "09", "nombre": "HUANCAVELICA"},
+    {"codigo": "10", "nombre": "HUANUCO"},
+    {"codigo": "11", "nombre": "ICA"},
+    {"codigo": "12", "nombre": "JUNIN"},
+    {"codigo": "13", "nombre": "LA LIBERTAD"},
+    {"codigo": "14", "nombre": "LAMBAYEQUE"},
+    {"codigo": "15", "nombre": "LIMA"},
+    {"codigo": "16", "nombre": "LORETO"},
+    {"codigo": "17", "nombre": "MADRE DE DIOS"},
+    {"codigo": "18", "nombre": "MOQUEGUA"},
+    {"codigo": "19", "nombre": "PASCO"},
+    {"codigo": "20", "nombre": "PIURA"},
+    {"codigo": "21", "nombre": "PUNO"},
+    {"codigo": "22", "nombre": "SAN MARTIN"},
+    {"codigo": "23", "nombre": "TACNA"},
+    {"codigo": "24", "nombre": "TUMBES"},
+    {"codigo": "25", "nombre": "UCAYALI"}
+  ],
+  "provincias": {
+    "01": [
+      {"codigo": "0101", "nombre": "CHACHAPOYAS"},
+      {"codigo": "0102", "nombre": "BAGUA"},
+      {"codigo": "0103", "nombre": "BONGARA"},
+      {"codigo": "0104", "nombre": "CONDORCANQUI"},
+      {"codigo": "0105", "nombre": "LUYA"},
+      {"codigo": "0106", "nombre": "RODRIGUEZ DE MENDOZA"},
+      {"codigo": "0107", "nombre": "UTCUBAMBA"}
+    ],
+    "04": [
+      {"codigo": "0401", "nombre": "AREQUIPA"},
+      {"codigo": "0402", "nombre": "CAMANA"},
+      {"codigo": "0403", "nombre": "CARAVELI"},
+      {"codigo": "0404", "nombre": "CASTILLA"},
+      {"codigo": "0405", "nombre": "CAYLLOMA"},
+      {"codigo": "0406", "nombre": "CONDESUYOS"},
+      {"codigo": "0407", "nombre": "ISLAY"},
+      {"codigo": "0408", "nombre": "LA UNION"}
+    ],
+    "15": [
+      {"codigo": "1501", "nombre": "LIMA"},
+      {"codigo": "1502", "nombre": "BARRANCA"},
+      {"codigo": "1503", "nombre": "CAJATAMBO"},
+      {"codigo": "1504", "nombre": "CANTA"},
+      {"codigo": "1505", "nombre": "CAÑETE"},
+      {"codigo": "1506", "nombre": "HUARAL"},
+      {"codigo": "1507", "nombre": "HUAROCHIRI"},
+      {"codigo": "1508", "nombre": "HUAURA"},
+      {"codigo": "1509", "nombre": "OYON"},
+      {"codigo": "1510", "nombre": "YAUYOS"}
+    ],
+    "08": [
+      {"codigo": "0801", "nombre": "CUSCO"},
+      {"codigo": "0802", "nombre": "ACOMAYO"},
+      {"codigo": "0803", "nombre": "ANTA"},
+      {"codigo": "0804", "nombre": "CALCA"},
+      {"codigo": "0805", "nombre": "CANAS"},
+      {"codigo": "0806", "nombre": "CANCHIS"},
+      {"codigo": "0807", "nombre": "URUBAMBA"}
+    ]
+  },
+  "distritos": {
+    "0102": [
+      {"codigo": "010201", "nombre": "BAGUA"},
+      {"codigo": "010202", "nombre": "ARAMANGO"},
+      {"codigo": "010203", "nombre": "COPALLIN"},
+      {"codigo": "010204", "nombre": "EL PARCO"},
+      {"codigo": "010205", "nombre": "IMAZA"},
+      {"codigo": "010206", "nombre": "LA PECA"}
+    ],
+    "0401": [
+      {"codigo": "040101", "nombre": "AREQUIPA"},
+      {"codigo": "040102", "nombre": "ALTO SELVA ALEGRE"},
+      {"codigo": "040103", "nombre": "CAYMA"},
+      {"codigo": "040104", "nombre": "CERRO COLORADO"},
+      {"codigo": "040105", "nombre": "CHARACATO"},
+      {"codigo": "040106", "nombre": "JACOBO HUNTER"},
+      {"codigo": "040107", "nombre": "JOSE LUIS BUSTAMANTE Y RIVERO"},
+      {"codigo": "040108", "nombre": "MARIANO MELGAR"},
+      {"codigo": "040109", "nombre": "MIRAFLORES"},
+      {"codigo": "040110", "nombre": "PAUCARPATA"},
+      {"codigo": "040111", "nombre": "SACHACA"},
+      {"codigo": "040112", "nombre": "SOCABAYA"},
+      {"codigo": "040113", "nombre": "YANAHUARA"},
+      {"codigo": "040114", "nombre": "YURA"}
+    ],
+    "1501": [
+      {"codigo": "150101", "nombre": "LIMA"},
+      {"codigo": "150102", "nombre": "ATE"},
+      {"codigo": "150103", "nombre": "BARRANCO"},
+      {"codigo": "150104", "nombre": "BREÑA"},
+      {"codigo": "150105", "nombre": "COMAS"},
+      {"codigo": "150106", "nombre": "MIRAFLORES"},
+      {"codigo": "150107", "nombre": "SAN ISIDRO"},
+      {"codigo": "150108", "nombre": "SAN JUAN DE LURIGANCHO"},
+      {"codigo": "150109", "nombre": "SAN MIGUEL"},
+      {"codigo": "150110", "nombre": "SURCO"}
+    ]
+  },
+  "locales": {
+    "010202": [
+      {"id": "L0001", "nombre": "IE MIGUEL MONETZA TAFUR", "centroPoblado": "ARAMANGO"},
+      {"id": "L0002", "nombre": "IE 16204 SAN JUAN", "centroPoblado": "ARAMANGO"},
+      {"id": "L0003", "nombre": "IE 16207 LA VERSALLA", "centroPoblado": "LA VERSALLA"}
+    ],
+    "040101": [
+      {"id": "L1001", "nombre": "IE GRAN UNIDAD MARIANO MELGAR", "centroPoblado": "AREQUIPA"},
+      {"id": "L1002", "nombre": "UNIVERSIDAD NACIONAL DE SAN AGUSTIN", "centroPoblado": "AREQUIPA"}
+    ],
+    "150101": [
+      {"id": "L2001", "nombre": "IE MERCEDES CABELLO DE CARBONERA", "centroPoblado": "LIMA"},
+      {"id": "L2002", "nombre": "IE NUESTRA SEÑORA DE GUADALUPE", "centroPoblado": "LIMA"}
+    ]
+  },
+  "mesas": {
+    "L0001": [
+      {"id": "18601020210", "codigoMesa": "000186"},
+      {"id": "18701020210", "codigoMesa": "000187"},
+      {"id": "18801020210", "codigoMesa": "000188"}
+    ],
+    "L0002": [
+      {"id": "19001020210", "codigoMesa": "000190"}
+    ],
+    "L1001": [
+      {"id": "20101040110", "codigoMesa": "000201"},
+      {"id": "20201040110", "codigoMesa": "000202"}
+    ],
+    "L2001": [
+      {"id": "30101150110", "codigoMesa": "000301"}
+    ]
+  }
+}
